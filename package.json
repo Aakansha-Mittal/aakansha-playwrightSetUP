@@ -1,0 +1,17 @@
+{
+  "name": "playwriteautomation",
+  "version": "1.0.0",
+  "description": "this is automation project",
+  "main": "index.js",
+  "scripts": {
+    "pretest": "",
+    "test": "npx playwright test --headed",
+    "posttest": ""
+  },
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.55.0",
+    "@types/node": "^24.5.2"
+  }
+}
